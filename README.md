@@ -52,22 +52,28 @@ The application is developed using Streamlit and provides interactive visualizat
 
 <!--Embed the Output picture at respective places as shown below as shown below-->
 #### Output1 - Application Dashboard
-<img width="1917" height="1136" alt="image" src="https://github.com/user-attachments/assets/e99c0c0a-55ee-468c-8baa-43799c0f1e0d" />
+<img width="1906" height="983" alt="image" src="https://github.com/user-attachments/assets/bdbcb6fe-adeb-4e40-8c0b-a34136f9917a" />
+
 
 #### Output2 - Resume Analysis
-<img width="1917" height="1133" alt="image" src="https://github.com/user-attachments/assets/2d43228a-9fcb-47c8-a31e-ff450b068027" />
+<img width="1896" height="983" alt="image" src="https://github.com/user-attachments/assets/6c391c31-0910-4c5a-b8c3-a8f6fb9dc089" />
+
 
 #### Output3 - Requirement Analysis
-<img width="1917" height="1131" alt="image" src="https://github.com/user-attachments/assets/760e8c03-157f-419e-8971-43a0068632a6" />
+<img width="1897" height="988" alt="image" src="https://github.com/user-attachments/assets/3b39b9a3-1ea1-41f3-b1fb-4a64acca521f" />
+
 
 #### Output4 - Job Description Ranking
-<img width="1917" height="1136" alt="image" src="https://github.com/user-attachments/assets/5304b2a5-d0d7-465a-8915-17f5659ea55e" />
+<img width="1898" height="982" alt="image" src="https://github.com/user-attachments/assets/8c99b7bd-5cf0-464f-b386-a126bdfc4580" />
+
 
 #### Output5 - Model Comparison
-<img width="1905" height="1136" alt="image" src="https://github.com/user-attachments/assets/603796c7-bf24-4dcb-9af3-3c4bd274ef47" />
+<img width="1898" height="982" alt="image" src="https://github.com/user-attachments/assets/8c99b7bd-5cf0-464f-b386-a126bdfc4580" />
+
 
 #### Output6 - Overall Insights
-<img width="1917" height="1125" alt="image" src="https://github.com/user-attachments/assets/76202c36-946d-4021-a7a4-ad325349a827" />
+<img width="1892" height="986" alt="image" src="https://github.com/user-attachments/assets/205f59a5-3cee-46e7-96c3-e019f960538e" />
+
 
 ## Note 
 Similarity scores represent textual relevance and do not indicate a candidate's probability of being hired. The system is intended to support resume analysis and job matching, not replace human recruitment decisions.
