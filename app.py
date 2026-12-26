@@ -108,10 +108,18 @@ div[data-testid="stDataFrame"] {
     color: #f5f3ff !important;
 }
 /* Fix text visibility inside light-colored cards */
-div[data-testid="stVerticalBlockBorderWrapper"] p,
-div[data-testid="stVerticalBlockBorderWrapper"] span,
-div[data-testid="stVerticalBlockBorderWrapper"] label {
-    color: #25213d !important;
+/* Dashboard information cards */
+div[data-testid="stAlert"] {
+    background: #1e293b !important;
+    border: 1px solid #51417e !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] strong {
+    color: #f5f3ff !important;
 }
 
 /* Fix graph text */
